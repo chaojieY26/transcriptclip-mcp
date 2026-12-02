@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.transcriptclip/mcp",
+  "title": "TranscriptClip",
+  "description": "Transcripts of TikTok, Instagram, YouTube, X, Facebook and RedNote videos, saved to your library.",
+  "version": "1.1.0",
+  "websiteUrl": "https://transcriptclip.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://transcriptclip.com/api/mcp"
+    }
+  ]
+}
